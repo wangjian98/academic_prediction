@@ -1,39 +1,35 @@
-# === Large model files (exceed GitHub 100MB limit) ===
-*.safetensors
-*.bin
-*.pt
-*.pth
-*.onnx
-*.gguf
+# IDE logs data (too large for git)
+*.csv
+*.zip
 
-# === HuggingFace cache ===
-models/hf_cache/
-
-# === Virtual environments ===
-tasks/venv/
-venv/
-env/
-.env
-
-# === Python cache ===
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.egg-info/
+venv/
 
-# === Logs ===
-*.log
-cron_*.log
-
-# === OS ===
+# OS
 .DS_Store
 Thumbs.db
 
-# === Video / large media ===
-*.mp4
-*.avi
-*.mov
+# Outputs (generated files)
+outputs/*.csv
+outputs/*.png
+outputs/*.xmind
 
-# === SQLite / DB ===
-*.db
-*.sqlite3
+# Temporary files
+/tmp/
+*.log
+
+# Model checkpoints
+*.pt
+*.pth
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
