@@ -30,12 +30,16 @@ CodeEMO_Organized/
 │   └── transformer_model.py  # Transformer模型
 ├── experiments/
 │   ├── __init__.py
-│   ├── unified_experiment.py # 统一实验脚本
+│   ├── unified_experiment.py      # 统一实验脚本（46特征）
+│   ├── ablation_7features_experiment.py  # 消融实验脚本（7特征）
 │   └── run_experiments.py   # 实验运行入口
 └── results/
     ├── experiment_results.json  # 原始实验数据
-    ├── comparison_table.md     # 对比结果表格
-    └── analysis.md            # 实验结果分析
+    ├── comparison_table.md     # 详细对比表格和分析
+    ├── analysis.md            # 深度分析报告
+    ├── ablation_7feat_results.json  # 7特征消融实验数据
+    ├── ablation_comparison.md  # 消融实验对比表格
+    └── ablation_analysis.md    # 消融实验分析报告
 ```
 
 ## 模型架构对比
@@ -57,6 +61,25 @@ CodeEMO_Organized/
 | LSTM | 0.7685 | 0.8812 | 4 |
 
 **结论**: BiLSTM在CS1数据集上表现最优，主要得益于双向建模能够同时捕捉学生的学习起点和考前行为模式。
+
+## 消融实验：7个基本特征 vs 46个完整特征
+
+### 7个基本特征
+| 索引 | 特征名称 | 含义 |
+|------|---------|------|
+| 0 | text_insert_mean | 文本插入事件的时间戳均值 |
+| 1 | text_remove_mean | 文本删除事件的时间戳均值 |
+| 2 | text_paste_mean | 粘贴事件的时间戳均值 |
+| 3 | focus_gained_mean | 获得焦点事件的时间戳均值 |
+| 4 | focus_lost_mean | 失去焦点事件的时间戳均值 |
+| 5 | run_mean | 运行代码事件的时间戳均值 |
+| 6 | submit_mean | 提交代码事件的时间戳均值 |
+
+### 运行消融实验
+```bash
+cd CodeEMO_Organized
+python experiments/ablation_7features_experiment.py
+```
 
 ## 运行方式
 
