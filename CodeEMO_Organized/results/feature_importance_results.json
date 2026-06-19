@@ -1,0 +1,115 @@
+{
+  "feature_importance_top10": [
+    {
+      "rank": 1,
+      "name": "meta_exercise_count",
+      "importance": 0.08944668067541041,
+      "cumulative": 0.08944668067541041
+    },
+    {
+      "rank": 2,
+      "name": "emotion_delete_ratio_std",
+      "importance": 0.06358874151855462,
+      "cumulative": 0.15303542219396504
+    },
+    {
+      "rank": 3,
+      "name": "emotion_focus_ratio_mean",
+      "importance": 0.0618276336541473,
+      "cumulative": 0.21486305584811233
+    },
+    {
+      "rank": 4,
+      "name": "submit_entropy",
+      "importance": 0.05676414292414141,
+      "cumulative": 0.2716271987722537
+    },
+    {
+      "rank": 5,
+      "name": "text_paste_entropy",
+      "importance": 0.03840368909567491,
+      "cumulative": 0.31003088786792865
+    },
+    {
+      "rank": 6,
+      "name": "text_remove_mean",
+      "importance": 0.029597329414321763,
+      "cumulative": 0.3396282172822504
+    },
+    {
+      "rank": 7,
+      "name": "text_paste_std",
+      "importance": 0.029209639987621164,
+      "cumulative": 0.36883785726987156
+    },
+    {
+      "rank": 8,
+      "name": "text_remove_std",
+      "importance": 0.029107052175971912,
+      "cumulative": 0.3979449094458435
+    },
+    {
+      "rank": 9,
+      "name": "emotion_delete_ratio_mean",
+      "importance": 0.028873585972878188,
+      "cumulative": 0.4268184954187217
+    },
+    {
+      "rank": 10,
+      "name": "emotion_edit_ratio_std",
+      "importance": 0.028772852706090316,
+      "cumulative": 0.455591348124812
+    }
+  ],
+  "group_importance": {
+    "basic_7": 0.15593283376922992,
+    "event_stat_21": 0.4379758880909156,
+    "trajectory_10": 0.10251996623845476,
+    "emotion_6": 0.23884505790048388,
+    "meta_2": 0.0902331781864899
+  },
+  "ablation_results": {
+    "7_basic": {
+      "accuracy": 0.8076147816349384,
+      "precision": 0.7253657694962043,
+      "recall": 0.7102822580645161,
+      "f1": 0.7093455183973182,
+      "auc": 0.8855382744495648
+    },
+    "28_event": {
+      "accuracy": 0.8161926091825308,
+      "precision": 0.7329946014156541,
+      "recall": 0.7356854838709678,
+      "f1": 0.730649701176017,
+      "auc": 0.8982542882744496
+    },
+    "38_style": {
+      "accuracy": 0.818253079507279,
+      "precision": 0.7451719345836992,
+      "recall": 0.7288306451612903,
+      "f1": 0.7283643484147004,
+      "auc": 0.8980222734254995
+    },
+    "46_full": {
+      "accuracy": 0.8310190369540873,
+      "precision": 0.747269547572323,
+      "recall": 0.7735887096774194,
+      "f1": 0.756328735223809,
+      "auc": 0.9043202764976959
+    },
+    "21_event_only": {
+      "accuracy": 0.8204703247480405,
+      "precision": 0.7393761063115901,
+      "recall": 0.7417338709677419,
+      "f1": 0.7364677834243052,
+      "auc": 0.8937772017409115
+    },
+    "18_meta": {
+      "accuracy": 0.8224860022396416,
+      "precision": 0.7491881268636487,
+      "recall": 0.7229838709677419,
+      "f1": 0.7330593784325128,
+      "auc": 0.9023233486943164
+    }
+  }
+}
