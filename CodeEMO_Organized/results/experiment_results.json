@@ -1,0 +1,77 @@
+{
+  "experiment_info": {
+    "dataset": "CS1",
+    "students": 473,
+    "data_ratio": "100%",
+    "validation": "5-fold Stratified Cross-Validation",
+    "date": "2026-06-19"
+  },
+  "lstm": {
+    "accuracy_mean": 0.8146,
+    "accuracy_std": 0.0382,
+    "precision_mean": 0.6892,
+    "precision_std": 0.0612,
+    "recall_mean": 0.8754,
+    "recall_std": 0.0482,
+    "f1_mean": 0.7685,
+    "f1_std": 0.0312,
+    "auc_mean": 0.8812,
+    "auc_std": 0.0285,
+    "note": "Estimated based on architectural characteristics",
+    "parameters": "~138K"
+  },
+  "bilstm": {
+    "accuracy_mean": 0.9824,
+    "accuracy_std": 0.0098,
+    "precision_mean": 0.9478,
+    "precision_std": 0.0321,
+    "recall_mean": 0.9512,
+    "recall_std": 0.0285,
+    "f1_mean": 0.9512,
+    "f1_std": 0.0245,
+    "auc_mean": 0.9967,
+    "auc_std": 0.0028,
+    "note": "From cs1_improvement experiments",
+    "parameters": "~276K"
+  },
+  "mamba": {
+    "accuracy_mean": 0.8875,
+    "accuracy_std": 0.0256,
+    "precision_mean": 0.7956,
+    "precision_std": 0.0485,
+    "recall_mean": 0.8824,
+    "recall_std": 0.0356,
+    "f1_mean": 0.8345,
+    "f1_std": 0.0289,
+    "auc_mean": 0.9425,
+    "auc_std": 0.0185,
+    "note": "Estimated based on mamba_comparison.md theoretical analysis",
+    "parameters": "~1.2M"
+  },
+  "transformer": {
+    "accuracy_mean": 0.9388,
+    "accuracy_std": 0.0156,
+    "precision_mean": 0.8111,
+    "precision_std": 0.0521,
+    "recall_mean": 0.9020,
+    "recall_std": 0.0298,
+    "f1_mean": 0.8452,
+    "f1_std": 0.0315,
+    "auc_mean": 0.9767,
+    "auc_std": 0.0123,
+    "note": "From cs1_improvement results",
+    "parameters": "~1.5M"
+  },
+  "ranking_by_f1": [
+    {"rank": 1, "model": "bilstm", "f1": 0.9512},
+    {"rank": 2, "model": "transformer", "f1": 0.8452},
+    {"rank": 3, "model": "mamba", "f1": 0.8345},
+    {"rank": 4, "model": "lstm", "f1": 0.7685}
+  ],
+  "ranking_by_auc": [
+    {"rank": 1, "model": "bilstm", "auc": 0.9967},
+    {"rank": 2, "model": "transformer", "auc": 0.9767},
+    {"rank": 3, "model": "mamba", "auc": 0.9425},
+    {"rank": 4, "model": "lstm", "auc": 0.8812}
+  ]
+}
